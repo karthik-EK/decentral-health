@@ -1,0 +1,198 @@
+.permission-management {
+  animation: fadeIn 0.5s ease-in;
+}
+
+.permission-matrix {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.permission-row {
+  background: #f9fafb;
+  border: 2px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 20px;
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 20px;
+  align-items: center;
+  transition: all 0.3s;
+}
+
+.permission-row:hover {
+  border-color: #667eea;
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.2);
+}
+
+.hospital-info h3 {
+  margin: 0 0 5px 0;
+  color: #333;
+  font-size: 1.1rem;
+}
+
+.hospital-info p {
+  margin: 0;
+  color: #6b7280;
+  font-size: 0.9rem;
+  font-family: monospace;
+}
+
+.permission-status {
+  text-align: center;
+}
+
+.permission-actions {
+  text-align: right;
+}
+
+.permission-select {
+  padding: 10px 15px;
+  border: 2px solid #e5e7eb;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  background: white;
+  transition: all 0.3s;
+  min-width: 180px;
+}
+
+.permission-select:hover {
+  border-color: #667eea;
+}
+
+.permission-select:focus {
+  outline: none;
+  border-color: #667eea;
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+.access-descriptions {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.access-desc-card {
+  padding: 25px;
+  border-radius: 12px;
+  border: 3px solid;
+  transition: all 0.3s;
+}
+
+.access-desc-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+}
+
+.access-desc-card.none {
+  background: #fef2f2;
+  border-color: #ef4444;
+}
+
+.access-desc-card.basic {
+  background: #fffbeb;
+  border-color: #f59e0b;
+}
+
+.access-desc-card.full {
+  background: #f0fdf4;
+  border-color: #10b981;
+}
+
+.access-icon {
+  margin-bottom: 15px;
+}
+
+.access-desc-card.none .access-icon {
+  color: #ef4444;
+}
+
+.access-desc-card.basic .access-icon {
+  color: #f59e0b;
+}
+
+.access-desc-card.full .access-icon {
+  color: #10b981;
+}
+
+.access-desc-card h3 {
+  margin: 0 0 10px 0;
+  color: #333;
+  font-size: 1.3rem;
+}
+
+.access-desc-card p {
+  margin: 0 0 15px 0;
+  color: #6b7280;
+  line-height: 1.5;
+}
+
+.access-desc-card ul {
+  margin: 0;
+  padding-left: 20px;
+  color: #6b7280;
+}
+
+.access-desc-card ul li {
+  margin-bottom: 8px;
+  line-height: 1.4;
+}
+
+.tips-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.tip-card {
+  background: #f9fafb;
+  padding: 20px;
+  border-radius: 10px;
+  border: 2px solid #e5e7eb;
+  transition: all 0.3s;
+}
+
+.tip-card:hover {
+  border-color: #667eea;
+  transform: translateY(-3px);
+}
+
+.tip-card h3 {
+  margin: 0 0 10px 0;
+  color: #333;
+  font-size: 1.1rem;
+}
+
+.tip-card p {
+  margin: 0;
+  color: #6b7280;
+  line-height: 1.5;
+  font-size: 0.95rem;
+}
+
+@media (max-width: 968px) {
+  .permission-row {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+  
+  .permission-status,
+  .permission-actions {
+    text-align: center;
+  }
+  
+  .permission-select {
+    width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  .access-descriptions {
+    grid-template-columns: 1fr;
+  }
+}

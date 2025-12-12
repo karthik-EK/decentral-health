@@ -1,0 +1,147 @@
+.medical-records {
+  animation: fadeIn 0.5s ease-in;
+}
+
+.patient-select {
+  font-size: 1rem;
+  padding: 12px;
+}
+
+.records-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.record-card {
+  background: #f9fafb;
+  border: 2px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 20px;
+  transition: all 0.3s;
+}
+
+.record-card:hover {
+  border-color: #667eea;
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.2);
+}
+
+.record-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.record-header h3 {
+  margin: 0 0 10px 0;
+  color: #333;
+  font-size: 1.3rem;
+}
+
+.record-meta {
+  text-align: right;
+}
+
+.record-meta p {
+  margin: 5px 0;
+  color: #6b7280;
+  font-size: 0.9rem;
+}
+
+.record-details {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+.detail-item {
+  margin-bottom: 15px;
+}
+
+.detail-item:last-child {
+  margin-bottom: 0;
+}
+
+.detail-item strong {
+  display: block;
+  color: #667eea;
+  margin-bottom: 5px;
+  font-size: 0.9rem;
+}
+
+.detail-item p {
+  margin: 0;
+  color: #333;
+  line-height: 1.6;
+}
+
+.record-footer {
+  margin-top: 15px;
+  padding-top: 15px;
+  border-top: 2px solid #e5e7eb;
+}
+
+.record-hash {
+  background: white;
+  padding: 12px;
+  border-radius: 8px;
+}
+
+.record-hash strong {
+  display: block;
+  color: #6b7280;
+  font-size: 0.85rem;
+  margin-bottom: 8px;
+}
+
+.record-hash p {
+  margin: 0;
+  font-family: monospace;
+  font-size: 0.75rem;
+  color: #667eea;
+  word-break: break-all;
+  background: #f3f4f6;
+  padding: 8px;
+  border-radius: 4px;
+}
+
+.privacy-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.privacy-item {
+  background: #f9fafb;
+  padding: 20px;
+  border-radius: 10px;
+  border: 2px solid #e5e7eb;
+}
+
+.privacy-item h3 {
+  margin: 0 0 10px 0;
+  color: #667eea;
+  font-size: 1.1rem;
+}
+
+.privacy-item p {
+  margin: 0;
+  color: #6b7280;
+  line-height: 1.5;
+}
+
+@media (max-width: 768px) {
+  .record-header {
+    flex-direction: column;
+  }
+  
+  .record-meta {
+    text-align: left;
+  }
+}

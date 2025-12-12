@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+package-lock.json
+
+# Build
+build/
+dist/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Truffle
+# Allow HealthcareConsortium.json for Vercel deployment
+# src/contracts/*.json
+
+# Misc
+.env
+*.log
